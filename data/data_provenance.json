@@ -1,0 +1,14 @@
+{
+  "mode": "restored_from_raw",
+  "source_sha256": "c749c6ad32250be6bf1d9d51a78d35fc1cd122221d07ecd5e819ff6ebc9a2b71",
+  "split_seed": 58,
+  "raw_rows": 8172,
+  "rows": 7978,
+  "legacy_source_match": true,
+  "dataset_sha256": "181274f56fd7b5397d78da1b5bf7fe1076fff03534d9ddbca722368171503be5",
+  "counts": {
+    "train": 5583,
+    "test": 1198,
+    "dev": 1197
+  }
+}
